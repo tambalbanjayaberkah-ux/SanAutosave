@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+dist/
+out/
+*.asi
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+
+# IDE / editor files
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
